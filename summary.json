@@ -1,0 +1,18 @@
+{
+  "monitoring_duration_seconds": 601.141352891922,
+  "monitoring_duration_minutes": 10.0190225481987,
+  "start_block": 31326455,
+  "end_block": 31327056,
+  "first_block": 31326456,
+  "last_block": 31327045,
+  "blocks_collected": 590,
+  "total_transactions": 59495,
+  "unique_addresses": 1165,
+  "total_value_transferred_wei": 876945552628240611,
+  "total_value_transferred_eth": 0.8769455526282406,
+  "start_timestamp": 1766415215,
+  "first_block_timestamp": 1766415216,
+  "last_block_timestamp": 1766415805,
+  "time_span_seconds": 589,
+  "collection_timestamp": "2025-12-22T17:03:36.737354"
+}

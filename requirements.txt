@@ -1,0 +1,9 @@
+requests
+matplotlib
+pandas
+numpy
+plotly
+kaleido
+
+
+
